@@ -1,0 +1,1 @@
+![](https://github.com/Remy-Maetz/ReMix-Tools/blob/master/.Documentation/ComponentValuesCopier.gif?raw=true)
